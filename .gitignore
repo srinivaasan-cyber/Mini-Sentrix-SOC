@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Docker
+*.pid
+
+# Environment Variables
+.env
+.env.*
+
+# Shuffle Runtime Data
+05_SOAR/Shuffle/Shuffle/shuffle-database/
+
+# Screenshots (optional)
+# 04_Screenshots/
+
+# Node
+node_modules/
+
+# Temporary files
+*.tmp05_SOAR/Shuffle/
+05_SOAR/Shuffle/
